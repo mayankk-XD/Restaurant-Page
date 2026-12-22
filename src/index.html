@@ -1,22 +1,48 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="./styles.css">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./styles.css" />
     <title>Restaurant Page</title>
-</head>
-<body>
+  </head>
+  <body>
     <header>
-        <nav>
-            <button>Home</button>
-            <button>Menu</button>
-            <button>Contact</button>
-        </nav>
+      <nav>
+        <h2 class="logo">The Hungry Bilota.</h2>
+
+        <div class="nav-links">
+          <button class="active">Home</button>
+          <button>Menu</button>
+          <button>Contact</button>
+        </div>
+      </nav>
     </header>
 
-    <div id="content"></div>
+    <div id="content">
+      <main class="hero">
+        <div class="hero-text">
+          <span class="eyebrow">A neighbourhood kitchen · Est. 2026</span>
+
+          <h1>Good food. Bad decisions. Happy stomachs.</h1>
+
+          <p>
+            A little chaos, a lot of flavour. Freshly cooked comfort food,
+            generous portions and good bites worth coming back for. Welcome to
+            The Hungry Bilota.
+          </p>
+
+          <button class="primary-btn">Explore our menu ↗</button>
+        </div>
+
+        <img
+          class="hero-image"
+          src="img..."
+          alt="Freshly prepared handmade pasta"
+        />
+      </main>
+    </div>
 
     <script src="./script.js"></script>
-</body>
+  </body>
 </html>
