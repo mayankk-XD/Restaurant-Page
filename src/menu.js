@@ -1,3 +1,14 @@
+
+import paneerTikka from "../image/paneer-tikka.jpg";
+import samosa from "../image/samosa.jpg";
+import masalaFries from "../image/masala-fries.jpg";
+import paneerButterMasala from "../image/paneer-butter-masala.jpg";
+import dalMakhani from "../image/dal-makhani.jpg";
+import biryani from "../image/biryani.jpg";
+import butterNaan from "../image/butter-naan.jpg";
+import garlicNaan from "../image/garlic-naan.jpg";
+import jeeraRice from "../image/jeera-rice.jpg";
+
 function menuPage() {
     const content = document.querySelector("#content");
 
@@ -23,25 +34,25 @@ function menuPage() {
         {
             name: "The Little Starters",
             items: [
-                ["Paneer Tikka", "Smoky grilled paneer with mint chutney.", "₹220"],
-                ["Samosa Duo", "Crispy pastry stuffed with spiced potatoes.", "₹90"],
-                ["Masala Fries", "Golden fries tossed in our house masala.", "₹130"]
+                ["Paneer Tikka", "Smoky grilled paneer with mint chutney.", "₹220", paneerTikka],
+                ["Samosa Duo", "Crispy pastry stuffed with spiced potatoes.", "₹90", samosa],
+                ["Masala Fries", "Golden fries tossed in our house masala.", "₹130", masalaFries]
             ]
         },
         {
             name: "Proper Comfort Food",
             items: [
-                ["Paneer Butter Masala", "Soft paneer in a rich, creamy tomato gravy.", "₹280"],
-                ["Dal Makhani", "Slow-cooked black lentils finished with butter.", "₹240"],
-                ["Veg Biryani", "Fragrant basmati rice with aromatic spices.", "₹250"]
+                ["Paneer Butter Masala", "Soft paneer in a rich, creamy tomato gravy.", "₹280", paneerButterMasala],
+                ["Dal Makhani", "Slow-cooked black lentils finished with butter.", "₹240", dalMakhani],
+                ["Veg Biryani", "Fragrant basmati rice with aromatic spices.", "₹250", biryani]
             ]
         },
         {
             name: "Something on the Side",
             items: [
-                ["Butter Naan", "Freshly baked and generously buttered.", "₹50"],
-                ["Garlic Naan", "Soft naan with garlic and fresh coriander.", "₹70"],
-                ["Jeera Rice", "Basmati rice tempered with roasted cumin.", "₹150"]
+                ["Butter Naan", "Freshly baked and generously buttered.", "₹50", butterNaan],
+                ["Garlic Naan", "Soft naan with garlic and fresh coriander.", "₹70", garlicNaan],
+                ["Jeera Rice", "Basmati rice tempered with roasted cumin.", "₹150", jeeraRice]
             ]
         }
     ];
@@ -60,6 +71,11 @@ function menuPage() {
             const card = document.createElement("div");
             card.classList.add("menu-card");
 
+            const image = document.createElement("img");
+            image.src = item[3];
+            image.alt = item[0];
+            image.classList.add("menu-image");
+
             const name = document.createElement("h3");
             name.textContent = item[0];
 
@@ -69,7 +85,7 @@ function menuPage() {
             const price = document.createElement("span");
             price.textContent = item[2];
 
-            card.append(name, details, price);
+            card.append(image, name, details, price);
             items.appendChild(card);
         });
 
