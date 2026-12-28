@@ -1,8 +1,9 @@
 
+import HtmlWebpackPlugin from "html-webpack-plugin";
 import path from "node:path";
 
 export default {
-    mode: "development",
+    mode: "production",
     entry: "./src/script.js",
     output: {
         path: path.resolve(import.meta.dirname, "dist"),
@@ -10,6 +11,11 @@ export default {
         assetModuleFilename: "images/[name][ext]",
         clean: true,
     },
+    plugins: [
+        new HtmlWebpackPlugin({
+            template: "./src/index.html",
+        }),
+    ],
     module: {
         rules: [
             {
