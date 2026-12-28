@@ -1,4 +1,4 @@
-
+import bilota from "../image/bilota.png";
 export default function homePage() {
     const content = document.querySelector("#content");
 
@@ -20,7 +20,7 @@ export default function homePage() {
 
             <img
                 class="hero-image"
-                src="/image/bilota.png"
+                src="${bilota}"
                 alt="The Hungry Bilota restaurant"
             />
         </main>
