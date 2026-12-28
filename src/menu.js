@@ -9,8 +9,9 @@ import butterNaan from "../image/butter-naan.jpg";
 import garlicNaan from "../image/garlic-naan.jpg";
 import jeeraRice from "../image/jeera-rice.jpg";
 
-function menuPage() {
+export default function menuPage() {
     const content = document.querySelector("#content");
+    content.innerHTML = "";
 
     const menu = document.createElement("div");
     menu.classList.add("menu");
@@ -95,5 +96,3 @@ function menuPage() {
 
     content.appendChild(menu);
 }
-
-export default menuPage;

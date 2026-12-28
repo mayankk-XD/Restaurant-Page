@@ -1,5 +1,7 @@
-function contactPage() {
+
+export default function contactPage() {
     const content = document.querySelector("#content");
+    content.innerHTML = "";
 
     const contact = document.createElement("div");
     contact.classList.add("contact");
@@ -11,10 +13,10 @@ function contactPage() {
     description.textContent = "We'd love to hear from you. Visit us or get in touch.";
 
     const address = document.createElement("p");
-    address.textContent = "123 Food Street, Raipur, Chhattisgarh";
+    address.textContent = "The Hungry Bilota, Billapur, Billu Pradesh";
 
     const phone = document.createElement("p");
-    phone.textContent = "Phone: +91 98765 43210";
+    phone.textContent = "Phone: +91 90X2X217X2";
 
     const email = document.createElement("p");
     email.textContent = "Email: hello@thehungrybilota.com";
@@ -22,5 +24,3 @@ function contactPage() {
     contact.append(heading, description, address, phone, email);
     content.appendChild(contact);
 }
-
-export default contactPage;
